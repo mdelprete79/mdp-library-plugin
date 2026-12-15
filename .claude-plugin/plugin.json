@@ -1,0 +1,17 @@
+{
+  "name": "mike-delprete-research-library",
+  "displayName": "Mike DelPrete's Research Library",
+  "version": "1.0.0",
+  "description": "Search Mike DelPrete's data-driven research on real estate tech: Zillow, Compass, Opendoor, iBuying, agent economics, private listings, and the Holy Grail of integrated transactions.",
+  "author": {
+    "name": "Mike DelPrete",
+    "email": "mike@mikedp.com",
+    "url": "https://www.mikedp.com"
+  },
+  "homepage": "https://library.mikedp.com/connector",
+  "license": "MIT",
+  "keywords": ["real estate", "proptech", "research", "portals", "brokerage", "ibuying"],
+  "documentationUrl": "https://library.mikedp.com/connector",
+  "supportUrl": "https://library.mikedp.com/connector",
+  "privacyPolicyUrl": "https://library.mikedp.com/connector/privacy"
+}

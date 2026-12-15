@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mike-delprete-research-library": {
+      "type": "http",
+      "url": "https://library.mikedp.com/mcp"
+    }
+  }
+}
