@@ -1,8 +1,8 @@
 {
   "name": "mike-delprete-research-library",
-  "displayName": "Mike DelPrete's Research Library",
-  "version": "1.1.0",
-  "description": "Search Mike DelPrete's data-driven research on real estate tech: Zillow, Compass, Opendoor, iBuying, agent economics, private listings, and the Holy Grail of integrated transactions.",
+  "displayName": "Real Estate Tech Research by Mike DelPrete",
+  "version": "1.2.0",
+  "description": "Mike DelPrete's data-driven research on real estate tech: portals (Zillow, Rightmove, REA Group), brokerages (Compass, eXp), commissions, iBuying and Opendoor, private listings, and AI.",
   "author": {
     "name": "Mike DelPrete"
   },
