@@ -1,6 +1,6 @@
 ---
-name: mike-delprete-research
-description: "Answer real estate technology questions from Mike DelPrete's published research library using its connector. Use when the user asks about real estate portals (Zillow, Redfin, CoStar, Rightmove, REA Group, Hemnet), brokerages (Compass, eXp, Real, RE/MAX, Anywhere), iBuying and Opendoor, agent economics, private or exclusive listings, MLSs, or integrated transaction platforms, or asks what Mike DelPrete has written, said, charted, or published."
+name: real-estate-proptech-research
+description: "Answer real estate and proptech questions from Mike DelPrete's published research library using its connector. Use when the user asks about real estate portals (Zillow, Redfin, Homes.com, CoStar, Rightmove, OnTheMarket, REA Group, Domain, Hemnet), brokerages (Compass, eXp, Real, RE/MAX, Anywhere), agent commissions and the NAR settlement, iBuying and Opendoor, agent economics, private, exclusive, or coming-soon listings, MLSs, or integrated transaction platforms, or asks what Mike DelPrete has written, said, charted, or published."
 ---
 
 # Mike DelPrete's Research Library
