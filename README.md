@@ -1,4 +1,4 @@
-# Real Estate & Proptech Research by Mike DelPrete
+# Mike DelPrete's Research Library
 
 I'm a real estate tech strategist, and my research is built on data: company filings, market share, and the unit economics behind the headlines. This plugin puts everything I've published, articles, podcasts, and reports, into your AI app.
 

@@ -1,7 +1,7 @@
 {
   "name": "mike-delprete-research-library",
-  "displayName": "Real Estate & Proptech Research by Mike DelPrete",
-  "version": "1.2.0",
+  "displayName": "Mike DelPrete's Research Library",
+  "version": "1.2.1",
   "description": "Mike DelPrete's real estate and proptech research: portals (Zillow, Redfin, Rightmove, REA Group), brokerages (Compass, eXp), commissions, MLS, iBuying, Opendoor, private listings, and AI.",
   "author": {
     "name": "Mike DelPrete"
