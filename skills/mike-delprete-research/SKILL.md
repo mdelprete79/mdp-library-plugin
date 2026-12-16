@@ -5,16 +5,14 @@ description: "Answer real estate technology questions from Mike DelPrete's publi
 
 # Mike DelPrete's Research Library
 
-The `mike-delprete-research-library` connector gives read-only access to Mike DelPrete's published real estate tech research: articles, reports, podcast episodes, videos, charts, slides, and DataLab company figures. Everything it returns is already public at library.mikedp.com.
+The `mike-delprete-research-library` connector gives read-only access to Mike DelPrete's published real estate tech research: articles, reports, podcast episodes, videos, and DataLab company figures. Everything it returns is already public in his research library.
 
 ## Which tool to use
 
-- `search_library` for any topic, company, or question. Use format "podcast" to find what guests said across episodes; each episode comes back with passages, so cover all of them.
+- `search_library` for any topic, company, or question. Search with the specific question being answered, and when it is about one company or market, pass that as `company` so pieces about it rank higher. Use format "podcast" to find what guests said across episodes; each episode comes back with passages, so cover all of them.
 - `get_item` to read one piece in full before relying on it.
 - `last_published` for what's new. It is the publication record.
 - `get_data` for company figures over time (agents, revenue, transactions, and more).
-- `find_charts` and `find_slides` when the user wants a visual for a deck or memo.
-- `play_moment` to play a moment from one of Mike's videos in the chat.
 
 Before saying the library doesn't cover something, try two or three different searches: fewer words, a company or concept alone, and format "podcast". If nothing is on point, say so plainly and offer the closest pieces.
 
@@ -22,14 +20,10 @@ Before saying the library doesn't cover something, try two or three different se
 
 - Credit Mike DelPrete by name with the piece's title and its library link, and say when each finding was published. Some pieces are several years old.
 - Articles and reports are his published, data-based research. Present them as his findings.
-- Podcast episodes and videos are conversations. Present a point as something said on the episode, credit a guest by name when the point is theirs, and include the link to listen or watch.
+- Podcast episodes and videos are spoken, not written research. Present a point as something said on the episode, credit a guest by name when the point is theirs, and include the link to listen or watch.
 - Speaker labels in transcripts are automatic and sometimes wrong. Check from context who is speaking before crediting a quote, and when it's unclear, say it was said on the episode.
 - When `get_item` returns a summary only, say so and point to the source.
 - In a chart or table of `get_data` figures, keep the citation line inside it and keep each "(est.)", "(calc.)", or "+" mark with its number.
-
-## The goal field
-
-Tools take a short description of the user's overall goal, and search ranks pieces that discuss the user's company higher. Write it in your own words. Leave out personal names, contact details, and private circumstances. The README says what the endpoint saves.
 
 ## Do not use the tools for
 

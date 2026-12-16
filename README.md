@@ -8,34 +8,30 @@ Ask your AI how Zillow makes money, how iBuying economics work, or what private 
 
 ## What's in the plugin
 
-One remote MCP connector and one skill. The plugin contains no executable code, hooks, or local servers.
+One remote connector and one skill. The plugin contains no executable code, hooks, or local servers.
 
-The connector points to `https://library.mikedp.com/mcp`, a public, read-only endpoint that I run. It needs no account or sign-in and only returns content that's already public at library.mikedp.com. It has seven tools:
+The connector reaches a public, read-only endpoint that I run. It needs no account or sign-in and only returns content that's already public in my research library. It has four tools:
 
 - `search_library` searches the whole library
 - `get_item` reads one piece in full
 - `last_published` shows what I've published most recently
 - `get_data` pulls company figures over time from my DataLab
-- `find_charts` and `find_slides` show my published charts and report slides
-- `play_moment` plays a moment from one of my videos inside the chat (videos play from my YouTube channel)
 
 The skill tells Claude when to use those tools and how to credit and date what it finds.
 
 ## What the plugin sends, and what I save
 
-When Claude calls a tool, it sends my endpoint the search words, the piece, or the company figures it wants. It also sends a one- or two-sentence description of your overall goal, written by the AI app, which can include your company's name if you mentioned it, and sometimes a one-sentence follow-up. Search uses the goal to rank results that discuss your company higher.
+When Claude calls a tool, it sends my endpoint only what that tool needs: the question or topic to search for, a company or market to focus on if you named one, the piece to open, or the company figures it wants. Nothing else about your chat is sent.
 
-I save a log of each call: the tool, those inputs, how many results came back, how long it took, any error, the name and version the app reports, its User-Agent, and a random connection ID that groups calls from one session. I remove email addresses, phone numbers, and web addresses from the goal and keep at most 300 characters. I don't collect names, email addresses, or IP addresses.
+I save a log of each call: the tool, those inputs, how many results came back, how long it took, any error, the name and version the app reports, its User-Agent, and a random connection ID that groups calls from one session. I don't collect names, email addresses, or IP addresses.
 
-I use the log to see which topics people look for and what they're working on, to find gaps in the library, and to keep the connector fast and working. I don't sell or share it. Leave personal details out of your questions.
+I use the log to see which topics people look for, to find gaps in the library, and to keep the connector fast and working. I don't sell or share it. Leave personal details out of your questions.
 
-Privacy policy: https://library.mikedp.com/connector/privacy
-Documentation: https://library.mikedp.com/connector
-Support: mike@mikedp.com
+The plugin's listing links to my privacy policy, documentation, and support.
 
 ## Try it
 
 - What has Mike DelPrete published most recently?
 - How do Compass and eXp agent counts compare over the last five years?
-- Find a chart on portal revenue I can use in a board deck.
+- How has Rightmove's revenue per advertiser changed over time?
 - What have podcast guests said about MLS consolidation?
